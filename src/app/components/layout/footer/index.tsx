@@ -120,9 +120,9 @@ const Footer = () => {
               </p>
               <p className="text-white text-sm">
                 Email :
-                <Link href="#" className="text-gray hover:text-white">
+                <Link href="mailto:ceofelixalex@epaphrashospitals.com" className="text-gray hover:text-white">
                   {" "}
-                  info@epaphrashospital.com
+                  ceofelixalex@epaphrashospitals.com
                 </Link>
               </p>
             </div>

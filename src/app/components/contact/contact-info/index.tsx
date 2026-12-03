@@ -17,7 +17,7 @@ const ContactInfo = () => {
                     Email Us
                   </span>
                   <p className="text-midnight_text/70 font-normal text-md max-w-80 pt-3 pb-7 dark:text-gray">
-                    info@epaphrashospital.com
+                    ceofelixalex@epaphrashospitals.com
                   </p>
                 </div>
               </div>
