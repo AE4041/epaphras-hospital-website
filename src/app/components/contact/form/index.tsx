@@ -34,7 +34,7 @@ const ContactForm = () => {
     e.preventDefault();
     setLoader(true);
 
-    fetch("https://formsubmit.co/ajax/info@epaphrashospital.com", {
+    fetch("https://formsubmit.co/ajax/ceofelixalex@epaphrashospitals.com", {
       method: "POST",
       headers: { "Content-type": "application/json" },
       body: JSON.stringify({
